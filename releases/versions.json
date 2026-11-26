@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-11-04T12:07:19+00:00",
+  "updated_at": "2026-11-26T06:17:28+00:00",
   "platforms": {
     "macos_apple_silicon": {
-      "latest": "3.3",
+      "latest": "3.4",
       "versions": [
+        {
+          "version": "3.4",
+          "published_at": "2026-11-26T06:17:28+00:00",
+          "zip": "Owly-macOS-Intel-3.4.zip",
+          "dmg": "Owly-macOS-Intel-3.4.dmg"
+        },
         {
           "version": "3.3",
           "published_at": "2026-11-04T12:07:19+00:00",
@@ -121,8 +127,14 @@
       ]
     },
     "macos_intel": {
-      "latest": "3.3",
+      "latest": "3.4",
       "versions": [
+        {
+          "version": "3.4",
+          "published_at": "2026-11-26T06:17:28+00:00",
+          "zip": "Owly-macOS-Intel-3.4.zip",
+          "dmg": "Owly-macOS-Intel-3.4.dmg"
+        },
         {
           "version": "3.3",
           "published_at": "2026-11-04T12:07:19+00:00",
